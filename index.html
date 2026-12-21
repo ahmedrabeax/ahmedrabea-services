@@ -322,6 +322,80 @@ html{scroll-behavior:auto}
 *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 .js .rv{opacity:1}.scrub{animation:none}
 }
+/* ===== portfolio expansion ===== */
+.prose p+p{margin-top:16px}
+.about-g{display:grid;gap:32px}
+@media(min-width:1024px){.about-g{grid-template-columns:1.25fr .75fr;align-items:start;gap:48px}}
+.facts{background:#FFFDF8;border:1px solid var(--line);border-radius:var(--r2);box-shadow:var(--sh);overflow:hidden;margin:0}
+.facts>div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 20px;border-bottom:1px solid var(--line);font-size:var(--t14)}
+.facts>div:last-child{border-bottom:0}
+.facts dt{opacity:.7;font-weight:600;flex:none}
+.facts dd{font-weight:800;text-align:end;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 12px;border-radius:999px;font-size:var(--t14);font-weight:700;background:rgba(10,107,99,.08);color:var(--teal);border:1px solid rgba(10,107,99,.18)}
+.dk .chip{background:rgba(67,234,213,.12);color:var(--mint);border-color:rgba(67,234,213,.28)}
+.latest{display:grid;gap:24px;margin-bottom:clamp(40px,6vw,64px)}
+@media(min-width:900px){.latest{grid-template-columns:1.35fr .65fr;align-items:start}}
+.vb{display:flex;flex-direction:column;background:rgba(247,243,234,.05);border:1px solid var(--line-d);border-radius:var(--r2);overflow:hidden;box-shadow:0 18px 48px rgba(0,0,0,.3)}
+.vb-play{position:relative;display:block;width:100%;border:0;padding:0;background:#072726;cursor:pointer;overflow:hidden}
+.vb-play .stage{position:relative;display:block;width:100%;aspect-ratio:16/9}
+.vb-play img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.vb-play:hover img{transform:scale(1.03)}
+.vb-play .pl2{position:absolute;inset:50% auto auto 50%;translate:-50% -50%;width:clamp(56px,9vw,76px);aspect-ratio:1;border-radius:50%;background:var(--mint);color:var(--petrol);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(67,234,213,.2),0 14px 34px rgba(0,0,0,.45);transition:transform .3s var(--ease)}
+.vb-play:hover .pl2{transform:scale(1.08)}
+.vb-play .pl2 svg{width:38%;height:38%;margin-inline-start:5%}
+.vb-play iframe,.vb-play video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.vb-b{padding:20px 24px 24px;display:flex;flex-direction:column;gap:8px}
+.vb-b .tag{align-self:flex-start}
+.vb-b h3{font-size:var(--t22);line-height:1.35}
+.vb-b p{font-size:var(--t14);opacity:.8}
+.vb.mini .vb-play .stage{aspect-ratio:4/5}
+.vgrid{display:grid;gap:20px}
+@media(min-width:640px){.vgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.vgrid{grid-template-columns:repeat(3,1fr)}}
+.vcard{display:flex;flex-direction:column;background:#FFFDF8;border:1px solid var(--line);border-radius:var(--r1);overflow:hidden;text-decoration:none;box-shadow:var(--sh);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.vcard:hover{transform:translateY(-4px);box-shadow:var(--sh-h)}
+.vthumb{position:relative;display:block;aspect-ratio:16/9;background:#0B3B3A;overflow:hidden}
+.vthumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.vcard:hover .vthumb img{transform:scale(1.05)}
+.vthumb .dur{position:absolute;inset:auto 8px 8px auto;background:rgba(7,39,38,.85);color:var(--ivory);font-size:12px;font-weight:800;padding:2px 8px;border-radius:6px;font-variant-numeric:tabular-nums}
+.vbody{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px}
+.vbody h4{font-size:var(--t16);font-weight:800;line-height:1.45;margin:0}
+.vbody .vw{font-size:var(--t14);opacity:.6;font-variant-numeric:tabular-nums}
+.feature{display:grid;gap:32px;background:var(--petrol);color:var(--ivory);border-radius:var(--r2);padding:clamp(24px,4vw,40px);margin-bottom:clamp(40px,6vw,56px);border:1px solid rgba(247,243,234,.16);box-shadow:0 24px 64px rgba(14,27,26,.18)}
+@media(min-width:1024px){.feature{grid-template-columns:1.1fr .9fr;align-items:center}}
+.feature h3{font-size:clamp(var(--t22),3.4vw,var(--t36));margin:12px 0 16px;line-height:1.25}
+.feature p{opacity:.86}
+.fstats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line-d)}
+.fstats b{display:block;font-size:var(--t22);font-weight:900;color:var(--mint);font-variant-numeric:tabular-nums}
+.fstats span{display:block;font-size:12px;opacity:.75;margin-top:4px}
+.stills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stills img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid rgba(247,243,234,.2)}
+.tline{display:grid;gap:0}
+.tli{position:relative;padding-inline-start:32px;padding-bottom:36px;border-inline-start:2px solid var(--line);margin:0}
+.tli:last-child{padding-bottom:0;border-inline-start-color:transparent}
+.tli::before{content:"";position:absolute;inset-inline-start:-9px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--mint);border:3px solid var(--ivory)}
+.lt2 .tli::before{border-color:var(--ivory-2)}
+.tly{display:inline-block;font-size:var(--t14);font-weight:800;color:var(--teal);margin-bottom:6px}
+.tli h3{font-size:var(--t22);line-height:1.35}
+.tli .org{margin-top:4px;opacity:.72;font-size:var(--t14)}
+.tli ul{margin-top:12px;display:grid;gap:8px}
+.tli li{display:flex;gap:10px;font-size:var(--t14);opacity:.86;margin:0}
+.tli li svg{width:18px;height:18px;color:var(--teal);flex:none;margin-top:3px}
+.certs{display:grid;gap:20px}
+@media(min-width:900px){.certs{grid-template-columns:repeat(3,1fr)}}
+.cert{background:#FFFDF8;border:1px solid var(--line);border-radius:var(--r2);padding:24px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:8px}
+.cert .ib{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(10,107,99,.1);color:var(--teal);margin-bottom:8px}
+.cert h3{font-size:var(--t18);line-height:1.4}
+.cert .cm{font-size:var(--t14);font-weight:700;color:var(--gold)}
+.cert p{font-size:var(--t14);opacity:.78}
+.banner{display:block;width:100%;height:auto;border-radius:var(--r2);border:1px solid var(--line);box-shadow:var(--sh);margin-bottom:16px}
+.dgrid{display:grid;gap:16px}
+@media(min-width:640px){.dgrid{grid-template-columns:repeat(3,1fr)}}
+.dgrid figure{margin:0}
+.dgrid img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r1);border:1px solid var(--line);box-shadow:var(--sh)}
+.dgrid figcaption{font-size:var(--t14);opacity:.7;margin-top:8px}
+@media(min-width:1024px){.ft-g{grid-template-columns:1.05fr .85fr .75fr auto;gap:40px}}
 </style>
 </head>
 <body>
@@ -356,10 +430,11 @@ html{scroll-behavior:auto}
 <span data-i18n="brand">أحمد ربيع</span>
 </a>
 <nav class="nav" aria-label="Main">
+<a href="#about" data-i18n="n0">عنّي</a>
 <a href="#services" data-i18n="n1">الخدمات</a>
+<a href="#experience" data-i18n="n6">الخبرة</a>
 <a href="#work" data-i18n="n2">الأعمال</a>
-<a href="#process" data-i18n="n3">طريقة العمل</a>
-<a href="#pricing" data-i18n="n4">الباقات</a>
+<a href="#films" data-i18n="n7">الأفلام</a>
 <a href="#faq" data-i18n="n5">الأسئلة</a>
 </nav>
 <button class="lang" id="lang" type="button">EN</button>
@@ -368,10 +443,11 @@ html{scroll-behavior:auto}
 </div>
 </header>
 <div class="mm" id="mm">
+<a href="#about" data-i18n="n0">عنّي</a>
 <a href="#services" data-i18n="n1">الخدمات</a>
+<a href="#experience" data-i18n="n6">الخبرة</a>
 <a href="#work" data-i18n="n2">الأعمال</a>
-<a href="#process" data-i18n="n3">طريقة العمل</a>
-<a href="#pricing" data-i18n="n4">الباقات</a>
+<a href="#films" data-i18n="n7">الأفلام</a>
 <a href="#faq" data-i18n="n5">الأسئلة</a>
 <a class="btn btn-p" data-wa href="https://wa.me/201503995998" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg><span data-i18n="h_cta1">ابدأ مشروعك على واتساب</span></a>
 </div>
@@ -448,7 +524,39 @@ html{scroll-behavior:auto}
 </div>
 </section>
 
-<section class="sec lt" id="services" aria-labelledby="sv-h">
+<section class="sec lt" id="about" aria-labelledby="ab-h">
+<div class="wrap">
+<div class="sh rv">
+<p class="eyebrow" data-i18n="ab_e">عنّي</p>
+<h2 id="ab-h" data-i18n="ab_t">مسارين في واحد: عين المهندس وحسّ الحكّاء</h2>
+</div>
+<div class="about-g">
+<div class="prose rv">
+<p data-i18n="ab_p1">أنا أحمد ربيع حسن، مونتير ومنتج فيديو بالذكاء الاصطناعي وصانع محتوى يوتيوب. بأخد الفيديو من الفكرة للنسخة النهائية: سيناريو، مشاهد مولّدة، تعليق صوتي، دبلجة وترجمة، مونتاج، وغلاف.</p>
+<p data-i18n="ab_p2">بدأت المونتاج في يناير 2023. بعد تلات سنين عندي قناة عربية في العلوم والتاريخ، وقناة إنجليزية لأفلام الـAI، وفيلم أنيميشن طويل من تأليفي ومنشور. بكتب السيناريو، بولّد المشاهد، بوجّه الصوت، وبعمل الدبلجة والترجمة بـ14 لغة، وبقطّع المونتاج النهائي بنفسي.</p>
+<p data-i18n="ab_p3">اللي بيفرق إن ورا الشغل نظام: ستايل ولوحة ألوان مثبّتين عشان الشخصيات تفضل متسقة على 180 لقطة، وسؤال واحد كخُطّاف، وغلاف بيشد، وتسليم بكل لغة الجمهور بيتكلمها. النظام ده بنيته لنفسي وبستخدمه مع العملاء.</p>
+<p data-i18n="ab_p4">وبالتوازي بدرس هندسة الاتصالات في كلية هندسة الدلتا، التخرج المتوقع 2027، مع CCNA وأساسيات الأمن السيبراني ومعامل تصميم شبكات على Cisco Packet Tracer.</p>
+<div class="chips">
+<span class="chip" data-i18n="ab_c1">برد خلال 24 ساعة</span>
+<span class="chip" data-i18n="ab_c2">موعد تسليم ثابت قبل البدء</span>
+<span class="chip" data-i18n="ab_c3">تعديلين مجاناً</span>
+<span class="chip" data-i18n="ab_c4">عربي وإنجليزي</span>
+</div>
+</div>
+<dl class="facts rv">
+<div><dt data-i18n="ab_f1">الاسم الكامل</dt><dd data-i18n="ab_v1">أحمد ربيع حسن</dd></div>
+<div><dt data-i18n="ab_f2">التخصص</dt><dd data-i18n="ab_v2">هندسة اتصالات — كلية هندسة الدلتا</dd></div>
+<div><dt data-i18n="ab_f3">التخرج المتوقع</dt><dd data-i18n="ab_v3">2027</dd></div>
+<div><dt data-i18n="ab_f4">الشهادات</dt><dd data-i18n="ab_v4">CCNAv7 · أساسيات الأمن السيبراني</dd></div>
+<div><dt data-i18n="ab_f5">اللغات</dt><dd data-i18n="ab_v5">عربي (اللغة الأم) · إنجليزي (جيد)</dd></div>
+<div><dt data-i18n="ab_f6">بشتغل من</dt><dd data-i18n="ab_v6">يناير 2023</dd></div>
+<div><dt data-i18n="ab_f7">متاح لـ</dt><dd data-i18n="ab_v7">فريلانس وشغل عن بُعد</dd></div>
+</dl>
+</div>
+</div>
+</section>
+
+<section class="sec lt2" id="services" aria-labelledby="sv-h">
 <div class="wrap">
 <div class="sh rv">
 <p class="eyebrow" data-i18n="sv_e">الخدمات</p>
@@ -495,12 +603,95 @@ html{scroll-behavior:auto}
 </div>
 </section>
 
+<section class="sec lt" id="experience" aria-labelledby="ex-h">
+<div class="wrap">
+<div class="sh rv">
+<p class="eyebrow" data-i18n="ex_e">الخبرة</p>
+<h2 id="ex-h" data-i18n="ex_t">شغل متواصل من يناير 2023</h2>
+<p data-i18n="ex_s">من قناة بنيتها من الصفر، لفيلم أنيميشن كامل، لقناة إنجليزية، لشغل فريلانس مع عملاء.</p>
+</div>
+<ol class="tline stg">
+<li class="tli"><span class="tly" data-i18n="e1_y">2023 — الآن</span><h3 data-i18n="e1_t">صانع محتوى ومونتير · Ahmed Rabea X (يوتيوب، عربي)</h3><p class="org" data-i18n="e1_o">قناة عربية في العلوم والتاريخ بنيتها من الصفر.</p><ul>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e1_b1">بكتب السيناريو، بمونتج، بصمم الغلاف، بترجم، وبنشر كل فيديو بنفسي.</span></li>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e1_b2">بنيت فورمات متكرر: سؤال واحد كخُطّاف، تعبئة قايمة على الغلاف، وإيقاع شورتس.</span></li>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e1_b3">يونيفرس بكتابه الخاص: X55، 8 حلقات، 5 شخصيات، وبطل متكرر.</span></li>
+</ul></li>
+<li class="tli"><span class="tly" data-i18n="e2_y">2026</span><h3 data-i18n="e2_t">كاتب ومخرج ومونتير · «الفراعنة والنار» (فيلم أنيميشن)</h3><p class="org" data-i18n="e2_o">فيلم قصصي 12 دقيقة، منشور 4 ديسمبر 2026.</p><ul>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e2_b1">كتبت القصة وقائمة 180 لقطة بتوقيت كل لقطة، وبعدها ولّدت كل فريم وحركته.</span></li>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e2_b2">وجّهت الصوت، وزمّنت التلات دبلجات جملة بجملة على التايم لاين.</span></li>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e2_b3">قطعت المونتاج النهائي 4K وسلّمته بعناوين وترجمة بـ14 لغة.</span></li>
+</ul></li>
+<li class="tli"><span class="tly" data-i18n="e3_y">الآن</span><h3 data-i18n="e3_t">منتج ومونتير · TimeForge Studio (يوتيوب، إنجليزي)</h3><p class="org" data-i18n="e3_o">قناة إنجليزية لأفلام AI قصيرة ووثائقيات سينمائية، أكتر من 40 فيديو منشور.</p><ul>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e3_b1">أفلام POV قصيرة ووثائقيات طويلة، منها وثائقي 41 دقيقة.</span></li>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e3_b2">ستايل مقفول وشخصيات متسقة على مدار اللقطات والحلقات.</span></li>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e3_b3">أفلام 4K عن مصر القديمة والفضاء وتكنولوجيا المستقبل.</span></li>
+</ul></li>
+<li class="tli"><span class="tly" data-i18n="e4_y">الآن</span><h3 data-i18n="e4_t">مونتير ومصمم وموشن فريلانس · عن بُعد</h3><p class="org" data-i18n="e4_o">شغل مباشر مع عملاء بالعربي والإنجليزي.</p><ul>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e4_b1">مونتاج يوتيوب وريلز وإعلانات، وتصحيح ألوان وصوت وترجمة.</span></li>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e4_b2">أفلام أنيميشن ومشاهد AI بشخصيات متسقة، وسيناريو وتعليق صوتي.</span></li>
+<li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="e4_b3">لوجو وبوسترات وأغلفة، وعروض وصفحات ويب بملف واحد.</span></li>
+</ul></li>
+</ol>
+</div>
+</section>
+
+<section class="sec lt2" id="study" aria-labelledby="st-h">
+<div class="wrap">
+<div class="sh rv">
+<p class="eyebrow" data-i18n="st_e">الدراسة والشهادات</p>
+<h2 id="st-h" data-i18n="st_t">هندسة الاتصالات، والشهادات اللي جانبها</h2>
+<p data-i18n="st_s">مسار أكاديمي في الشبكات والأمن، فوقه شهادات معتمدة ومعامل عملية.</p>
+</div>
+<div class="svc rv" style="margin-bottom:24px">
+<div class="ib"><svg class="ic"><use href="#i-web"/></svg></div>
+<h3 data-i18n="st_deg_t">بكالوريوس هندسة الاتصالات</h3>
+<p class="org" style="font-size:var(--t14);opacity:.72;margin-bottom:10px" data-i18n="st_deg_m">كلية هندسة الدلتا (Delta Higher Institute for Engineering and Technology) · 2021 — 2027 · التخرج المتوقع 2027</p>
+<p data-i18n="st_deg_d">مسار الشبكات والأمن السيبراني: TCP/IP، راوتينج وسويتشينج، VLANs، سبنتنج، حل مشاكل الشبكات، أساسيات الأمن والوعي بالمخاطر، مع معامل عملية على Cisco Packet Tracer.</p>
+<div class="chips">
+<span class="chip" data-i18n="st_ch1">Packet Tracer</span>
+<span class="chip" data-i18n="st_ch2">TCP/IP</span>
+<span class="chip" data-i18n="st_ch3">تصميم شبكات</span>
+<span class="chip" data-i18n="st_ch4">VLAN</span>
+<span class="chip" data-i18n="st_ch5">سبنتنج</span>
+</div>
+</div>
+<div class="certs stg">
+<article class="cert"><div class="ib"><svg class="ic"><use href="#i-globe"/></svg></div><h3 data-i18n="st_c1_t">CCNAv7: Switching, Routing, and Wireless Essentials</h3><span class="cm" data-i18n="st_c1_m">Cisco Networking Academy · مايو 2025</span><p data-i18n="st_c1_d">راوتينج، سويتشينج، عناوين IP، وحل مشاكل الشبكات — إتمام الكورس.</p></article>
+<article class="cert"><div class="ib"><svg class="ic"><use href="#i-wand"/></svg></div><h3 data-i18n="st_c2_t">Cyber Security — American Council</h3><span class="cm" data-i18n="st_c2_m">يوليو 2024 – أكتوبر 2024</span><p data-i18n="st_c2_d">أساسيات أمن الشبكات، الوعي بالمخاطر، وأفضل الممارسات.</p></article>
+<article class="cert"><div class="ib"><svg class="ic"><use href="#i-doc"/></svg></div><h3 data-i18n="st_c3_t">كورسات جامعية ومعامل</h3><span class="cm" data-i18n="st_c3_m">مقررات الشبكات ومعمارية الحاسب والرياضيات</span><p data-i18n="st_c3_d">معامل عملية في الأمن وتصميم الشبكات على Cisco Packet Tracer.</p></article>
+</div>
+<p class="wk-note rv" style="margin-top:24px"><span data-i18n="st_lang_t">اللغات: </span><span data-i18n="st_lang_d">عربي — اللغة الأم · إنجليزي — جيد (Good Working Proficiency)</span></p>
+</div>
+</section>
+
 <section class="sec dk" id="work" aria-labelledby="wk-h">
 <div class="wrap">
 <div class="sh rv">
 <p class="eyebrow" data-i18n="wk_e">الأعمال</p>
 <h2 id="wk-h" data-i18n="wk_t">أعمال تتحدث عن نفسها</h2>
 <p data-i18n="wk_s">ابدأ بالعرض التعريفي، ثم افتح أي نوع من المشاريع لترى ما أقدّمه فيه.</p>
+</div>
+<div class="latest">
+<article class="vb rv">
+<button class="vb-play" id="marsPlay" type="button" aria-label="شغّل فيلم سنه 2100" data-i18n-al="nw_aria">
+<span class="stage"><img src="https://i.ytimg.com/vi/IONzCo7LKG8/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="pl2" aria-hidden="true"><svg><use href="#i-play"/></svg></span></span>
+</button>
+<div class="vb-b">
+<span class="tag" data-i18n="nw_tag">أحدث فيلم على القناة</span>
+<h3>سنه 2100 : حكاية طفل اتولد على المريخ في المستقبل | فيلم</h3>
+<p data-i18n="nw_d">فيلم صامت من غير تعليق صوتي: حكاية طفل اتولد على المريخ في المستقبل، منشور على القناة العربية. دوس على الصورة ويتشغّل هنا.</p>
+</div>
+</article>
+<article class="vb mini rv">
+<button class="vb-play" id="adSilentPlay" type="button" aria-label="شغّل الإعلان الصامت" data-i18n-al="ad2_aria">
+<span class="stage"><img src="ad-silent-poster.jpg" alt="" width="1080" height="1920" loading="lazy" decoding="async"><span class="pl2" aria-hidden="true"><svg><use href="#i-play"/></svg></span></span>
+</button>
+<div class="vb-b">
+<span class="tag" data-i18n="ad2_tag">إعلان صامت · 30 ثانية</span>
+<h3 data-i18n="ad2_t">الإعلان الصامت الأول</h3>
+<p data-i18n="ad2_d">إعلان بتصميم حركي بس، من غير أي تعليق صوتي: خمس شباتر — سيناريو، مشاهد AI، صوت، مونتاج، وأرقام. اتعمل في ديسمبر 2026.</p>
+</div>
+</article>
 </div>
 <div class="rv">
 <div class="reel" id="reel">
@@ -517,6 +708,91 @@ html{scroll-behavior:auto}
 </div>
 <ul class="cards stg" id="cards"></ul>
 <p class="wk-note" data-i18n="wk_note">افتح أي بطاقة لعرض التفاصيل. المشاريع الكاملة على قناتي في يوتيوب وفي ملف أعمالي.</p>
+</div>
+</section>
+
+<section class="sec lt" id="films" aria-labelledby="fm-h">
+<div class="wrap">
+<div class="sh rv">
+<p class="eyebrow" data-i18n="fm_e">الأفلام والفيديوهات</p>
+<h2 id="fm-h" data-i18n="fm_t">أعمال كاملة تقدر تتفرج عليها</h2>
+<p data-i18n="fm_s">من فيلم أنيميشن 12 دقيقة، لفيديوهات طويلة وشورتس على القناة العربية، لأفلام ووثائقيات على القناة الإنجليزية. كل فيديو هنا شغل حقيقي منشور — دوس على أي كارت يتفتح على يوتيوب.</p>
+</div>
+<div class="feature rv">
+<div>
+<span class="tag" data-i18n="ff_tag">فيلم منشور</span>
+<h3 data-i18n="ff_t">الفراعنة والنار — أكبر سرقة مقابر في مصر القديمة</h3>
+<p data-i18n="ff_d">فيلم قصصي أنيميشن 12 دقيقة، أنا كاتبه ومخرجه ومونتيره: سنة 1110 قبل الميلاد، لصوص مقبرة الملك سوبك إمساف الثاني، والكهنة اللي أنقذوا المومياوات الملكية. 180 لقطة على ستايل واحد مثبّت، تلات دبلجات صوتية، وعناوين وترجمة بـ14 لغة. تصدير 4K، ومنشور 4 ديسمبر 2026.</p>
+<div class="fstats">
+<div><b>12:40</b><span data-i18n="ff_s1">مدة الفيلم</span></div>
+<div><b>180</b><span data-i18n="ff_s2">لقطة</span></div>
+<div><b>9</b><span data-i18n="ff_s3">شخصيات</span></div>
+<div><b>3</b><span data-i18n="ff_s4">دبلجات صوتية</span></div>
+<div><b>14</b><span data-i18n="ff_s5">لغة</span></div>
+<div><b>4K</b><span data-i18n="ff_s6">التصدير</span></div>
+</div>
+<div class="acts" style="margin-top:24px"><a class="btn btn-p" href="https://youtu.be/CRDMka6LlLQ" target="_blank" rel="noopener"><svg class="ic"><use href="#i-play"/></svg><span data-i18n="ff_cta">شوف الفيلم</span></a><a class="btn btn-g" href="https://www.youtube.com/@AhmedRabeaX" target="_blank" rel="noopener"><span data-i18n="ff_chan">القناة</span><svg class="ic ar"><use href="#i-arrow"/></svg></a></div>
+</div>
+<div class="stills">
+<img src="https://ahmedrabeax.github.io/portfolio/shot-120.jpg" alt="" width="720" height="1280" loading="lazy" decoding="async">
+<img src="https://ahmedrabeax.github.io/portfolio/shot-100.jpg" alt="" width="720" height="1280" loading="lazy" decoding="async">
+<img src="https://ahmedrabeax.github.io/portfolio/shot-115.jpg" alt="" width="720" height="1280" loading="lazy" decoding="async">
+</div>
+</div>
+<div class="rv">
+<div class="sgh"><span class="gi"><svg class="ic"><use href="#i-yt"/></svg></span><div><h3 data-i18n="f_long_t">يوتيوب بالعربي — الفيديوهات الطويلة</h3><p data-i18n="f_long_d">علوم وتاريخ، مكتوبة ومونتجة من الأول للآخر.</p></div></div>
+<div class="vgrid stg">
+<a class="vcard" href="https://youtu.be/CRDMka6LlLQ" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/CRDMka6LlLQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">12:40</span></span><span class="vbody"><h4>الفراعنة والنار: ماذا حدث في أكبر سرقة بمصر القديمة؟</h4><span class="vw">483 <span data-i18n="vw">مشاهدة</span></span></span></a>
+<a class="vcard" href="https://youtu.be/V-qW1vi3dCE" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/V-qW1vi3dCE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">3:54</span></span><span class="vbody"><h4>هل ستغزو الصين تايوان بحلول 2027؟ كل السيناريوهات</h4><span class="vw">1K <span data-i18n="vw">مشاهدة</span></span></span></a>
+<a class="vcard" href="https://youtu.be/uOM21fIwjeM" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/uOM21fIwjeM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">3:50</span></span><span class="vbody"><h4>أغلى شيء في الكون: جرام بـ62 تريليون دولار</h4><span class="vw">939 <span data-i18n="vw">مشاهدة</span></span></span></a>
+<a class="vcard" href="https://youtu.be/G8r1lpuAyh8" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/G8r1lpuAyh8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">8:13</span></span><span class="vbody"><h4>نوستالجيا مظلمة: الخطايا السبع وراء الكمال | فيلم قصير</h4><span class="vw">451 <span data-i18n="vw">مشاهدة</span></span></span></a>
+</div>
+</div>
+<div class="rv" style="margin-top:clamp(40px,6vw,64px)">
+<div class="sgh"><span class="gi"><svg class="ic"><use href="#i-film"/></svg></span><div><h3 data-i18n="f_short_t">شورتس — أقوى الأفكار</h3><p data-i18n="f_short_d">عمودي 9:16، مبني على خُطّاف واحد.</p></div></div>
+<div class="vgrid stg">
+<a class="vcard" href="https://youtu.be/Cj9AuhOp1Mo" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/Cj9AuhOp1Mo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"></span><span class="vbody"><h4>حصل إيه في الليلة اللي غيرت حياتي للأبد</h4></span></a>
+<a class="vcard" href="https://youtu.be/t1RPqhhRIJg" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/t1RPqhhRIJg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"></span><span class="vbody"><h4>ارجع معايا يوم كامل من طفولة جيل الألفينات</h4></span></a>
+<a class="vcard" href="https://youtu.be/Lzk19QoOgTE" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/Lzk19QoOgTE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"></span><span class="vbody"><h4>كيف اختفى أخطر خاطف طائرات في التاريخ؟</h4></span></a>
+<a class="vcard" href="https://youtu.be/QhnnD-539PE" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/QhnnD-539PE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"></span><span class="vbody"><h4>أسرار ليوناردو دافنشي ولغز الموناليزا</h4></span></a>
+<a class="vcard" href="https://youtu.be/xNDnOLyTL50" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/xNDnOLyTL50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"></span><span class="vbody"><h4>ماذا لو كنت في مفاعل تشيرنوبل ليلة الانفجار؟</h4></span></a>
+<a class="vcard" href="https://youtu.be/3mEXaDQfQ7M" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/3mEXaDQfQ7M/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"></span><span class="vbody"><h4>أغلى 5 مصايف في العالم</h4></span></a>
+</div>
+</div>
+<div class="rv" style="margin-top:clamp(40px,6vw,64px)">
+<div class="sgh"><span class="gi"><svg class="ic"><use href="#i-globe"/></svg></span><div><h3 data-i18n="f_en_t">TimeForge Studio — القناة الإنجليزية</h3><p data-i18n="f_en_d">أكتر من 40 فيديو منشور: أفلام AI قصيرة ووثائقيات سينمائية بالإنجليزي، من فيلم دقيقة واحدة لوثائقي 41 دقيقة.</p></div></div>
+<div class="vgrid stg">
+<a class="vcard" href="https://youtu.be/izA2V8b2DNI" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/izA2V8b2DNI/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">5:42</span></span><span class="vbody"><h4>What would ancient Egypt have been like in the Ice Age?</h4><span class="vw">96 <span data-i18n="vw">مشاهدة</span></span></span></a>
+<a class="vcard" href="https://youtu.be/_f1VkuBgO_M" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/_f1VkuBgO_M/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">7:01</span></span><span class="vbody"><h4>Will China Invade Taiwan by 2027? Every Possible Scenario</h4><span class="vw">133 <span data-i18n="vw">مشاهدة</span></span></span></a>
+<a class="vcard" href="https://youtu.be/QQNVHuW-BJo" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/QQNVHuW-BJo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">10:00</span></span><span class="vbody"><h4>The Dark Future of AI | Humanity&#39;s Biggest Threat by 2035</h4><span class="vw">93 <span data-i18n="vw">مشاهدة</span></span></span></a>
+<a class="vcard" href="https://youtu.be/7kQCN-LntVI" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/7kQCN-LntVI/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">10:16</span></span><span class="vbody"><h4>Unveiling Atlantis: An AI-Generated Epic | Full Short Film</h4><span class="vw">1.3K <span data-i18n="vw">مشاهدة</span></span></span></a>
+<a class="vcard" href="https://youtu.be/JnAIWuHGYFM" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/JnAIWuHGYFM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">4:38</span></span><span class="vbody"><h4>Life on Mars: ARES-9 Mission Impossible | AI short film</h4><span class="vw">310 <span data-i18n="vw">مشاهدة</span></span></span></a>
+<a class="vcard" href="https://youtu.be/aH7vbRieWkY" target="_blank" rel="noopener"><span class="vthumb"><img src="https://i.ytimg.com/vi/aH7vbRieWkY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="dur">3:07</span></span><span class="vbody"><h4>City 2100: A Futuristic Journey | AI short film</h4><span class="vw">1.4K <span data-i18n="vw">مشاهدة</span></span></span></a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec lt2" id="design" aria-labelledby="ds-h">
+<div class="wrap">
+<div class="sh rv">
+<p class="eyebrow" data-i18n="ds_e">التصميم</p>
+<h2 id="ds-h" data-i18n="ds_t">هوية بصرية وأغلفة بتشد</h2>
+<p data-i18n="ds_s">بانر القناة، وأغلفة الفيديوهات، ولوجو وبوسترات وبوستات سوشيال — نفس الستايل على كل منصة.</p>
+</div>
+<div class="rv">
+<img class="banner" src="banner-main.jpg" alt="بانر قناة Ahmed Rabea X" width="1600" height="900" loading="lazy" decoding="async">
+<p class="wk-note" style="margin-bottom:24px"><b data-i18n="ds_b_t">بانر القناة:</b> <span data-i18n="ds_b_d">لوجو وألوان ووعد القناة في شريط واحد.</span></p>
+<div class="dgrid stg">
+<figure><img src="https://i.ytimg.com/vi/CRDMka6LlLQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><figcaption data-i18n="ds_th1">غلاف فيلم الفراعنة والنار</figcaption></figure>
+<figure><img src="https://i.ytimg.com/vi/G8r1lpuAyh8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><figcaption data-i18n="ds_th2">غلاف نوستالجيا مظلمة</figcaption></figure>
+<figure><img src="https://i.ytimg.com/vi/uOM21fIwjeM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><figcaption data-i18n="ds_th3">غلاف أغلى شيء في الكون</figcaption></figure>
+<figure><img src="https://i.ytimg.com/vi/V-qW1vi3dCE/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><figcaption data-i18n="ds_th4">غلاف تايوان 2027</figcaption></figure>
+<figure><img src="https://i.ytimg.com/vi/t1RPqhhRIJg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><figcaption data-i18n="ds_th5">غلاف شورت طفولة الألفينات</figcaption></figure>
+<figure><img src="https://i.ytimg.com/vi/xNDnOLyTL50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><figcaption data-i18n="ds_th6">غلاف تشيرنوبل</figcaption></figure>
+</div>
+<p class="wk-note" style="margin-top:20px" data-i18n="ds_note">التصميم بيتم على Canva وبأدوات ويب، وبيتسلم بمقاسات كل منصة.</p>
+</div>
 </div>
 </section>
 
@@ -588,6 +864,8 @@ html{scroll-behavior:auto}
 <div class="fq"><h3><button type="button" aria-expanded="false" aria-controls="a4" id="b4"><span data-i18n="q4">هل يمكن تعديل العمل بعد التسليم الأول؟</span><span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button></h3><div class="pn" id="a4" role="region" aria-labelledby="b4"><div><p data-i18n="a4">نعم. تُتفق جولات التعديل ضمن عرض السعر. أفضّل أن أشاركك نسخة أولية مبكرة لتجمع ملاحظاتك في وقت مبكر، فتكون التعديلات الأخيرة بسيطة.</p></div></div></div>
 <div class="fq"><h3><button type="button" aria-expanded="false" aria-controls="a5" id="b5"><span data-i18n="q5">ما اللغات المتاحة للتعليق الصوتي والترجمة؟</span><span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button></h3><div class="pn" id="a5" role="region" aria-labelledby="b5"><div><p data-i18n="a5">التعليق الصوتي والدبلجة بالعربية والإنجليزية والإسبانية، إضافة إلى 10 لغات أخرى. أما الترجمة النصية فقد نفّذتها بـ14 لغة. اذكر لغتك المطلوبة وسأؤكد لك التفاصيل.</p></div></div></div>
 <div class="fq"><h3><button type="button" aria-expanded="false" aria-controls="a6" id="b6"><span data-i18n="q6">ماذا أرسل لك لأبدأ؟</span><span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button></h3><div class="pn" id="a6" role="region" aria-labelledby="b6"><div><p data-i18n="a6">أرسل المواد الخام إن وُجدت (فيديو أو صوت أو صور)، والنص أو الفكرة، وأمثلة تعجبك، وشعارك وألوانك. وإن لم تكن لديك مواد، نبدأ من الفكرة والسيناريو.</p></div></div></div>
+<div class="fq"><h3><button type="button" aria-expanded="false" aria-controls="a7" id="b7"><span data-i18n="q7">هل أقدر أشوف أفلام كاملة من شغلك؟</span><span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button></h3><div class="pn" id="a7" role="region" aria-labelledby="b7"><div><p data-i18n="a7">أيوه. فيلم «الفراعنة والنار» 12 دقيقة منشور على قناتي، والقناة الإنجليزية فيها أكتر من 40 فيديو، من فيلم دقيقة واحدة لوثائقي 41 دقيقة. كلهم على يوتيوب وبالروابط في قسم الأفلام فوق.</p></div></div></div>
+<div class="fq"><h3><button type="button" aria-expanded="false" aria-controls="a8" id="b8"><span data-i18n="q8">بتشتغل بالإنجليزي؟</span><span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button></h3><div class="pn" id="a8" role="region" aria-labelledby="b8"><div><p data-i18n="a8">أيوه. عندي قناة إنجليزية كاملة (TimeForge Studio) بكتابة وتعليق صوتي ومونتاج بالإنجليزي، والشغل مع العملاء بيتم بالعربي أو الإنجليزي، والدبلجة والترجمة بأكتر من لغة.</p></div></div></div>
 </div>
 </div>
 </section>
@@ -651,6 +929,19 @@ html{scroll-behavior:auto}
 <li><a href="https://www.youtube.com/@AhmedRabeaX" target="_blank" rel="noopener"><svg class="ic"><use href="#i-yt"/></svg><span data-i18n="ft_yt">قناة يوتيوب @AhmedRabeaX</span></a></li>
 <li><a href="https://ahmedrabeax.github.io/portfolio/index" target="_blank" rel="noopener"><svg class="ic"><use href="#i-globe"/></svg><span data-i18n="ft_pf">ملف الأعمال</span></a></li>
 <li><a href="https://drive.google.com/file/d/1pMWjxDnupMKO-XWCtrL9CUtq4yXZeRXT/view" target="_blank" rel="noopener"><svg class="ic"><use href="#i-play"/></svg><span data-i18n="ft_rl">العرض التعريفي</span></a></li>
+<li><a href="https://www.youtube.com/@timeforgestudio1" target="_blank" rel="noopener"><svg class="ic"><use href="#i-yt"/></svg><span data-i18n="ft_yt2">قناة TimeForge الإنجليزية</span></a></li>
+<li><a href="https://ahmedrabeax.github.io/portfolio/cv.pdf" target="_blank" rel="noopener"><svg class="ic"><use href="#i-doc"/></svg><span data-i18n="ft_cv">السيرة الذاتية (PDF)</span></a></li>
+<li><a href="mailto:ahmedrabea20030gjb@gmail.com"><svg class="ic"><use href="#i-mail"/></svg><span>ahmedrabea20030gjb@gmail.com</span></a></li>
+</ul>
+</div>
+<div>
+<h3 data-i18n="ft_soc">الشبكات</h3>
+<ul>
+<li><a href="https://www.instagram.com/ahmedrabeax.1" target="_blank" rel="noopener"><svg class="ic"><use href="#i-ig"/></svg><span>Instagram · @ahmedrabeax.1</span></a></li>
+<li><a href="https://www.linkedin.com/in/ahmed-rabea-a7a965394/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-li"/></svg><span>LinkedIn · ahmed-rabea</span></a></li>
+<li><a href="https://www.tiktok.com/@ahmedrabeax.1" target="_blank" rel="noopener"><svg class="ic"><use href="#i-tt"/></svg><span>TikTok · @ahmedrabeax.1</span></a></li>
+<li><a href="https://www.facebook.com/ahmedrabeax" target="_blank" rel="noopener"><svg class="ic"><use href="#i-fb"/></svg><span>Facebook · ahmedrabeax</span></a></li>
+<li><a href="https://t.me/AhmedRabeaX" target="_blank" rel="noopener"><svg class="ic"><use href="#i-tg"/></svg><span>Telegram · @AhmedRabeaX</span></a></li>
 </ul>
 </div>
 <div>
@@ -733,7 +1024,43 @@ q6:'What should I send to get started?',a6:"Send any raw material you have (vide
 qt_e:'Request a quote',qt_t:'Tell me about your project',qt_s:"Fill in the form and WhatsApp opens with a ready message containing all the details. Nothing is sent until you press send inside WhatsApp.",
 qt_l:'What helps to mention?',qt_b1:'The type of content and where it will be published',qt_b2:'Approximate length and the languages you need',qt_b3:'Examples you like and your deadline',
 f_name:'Name',f_ph_name:'Your name',f_svc:'Service',f_svc_ph:'Choose a service',f_other:'Other',f_det:'Project details',f_ph_det:'Example: a 10-minute YouTube video that needs editing and English subtitles',f_bud:'Budget (optional)',f_ph_bud:'Example: 5,000 EGP',f_dl:'Deadline (optional)',f_send:'Open WhatsApp with my message',f_hint:'WhatsApp opens with a filled-in message that you can edit before sending.',
-ft_b:'Video editor, content creator and communications engineer. From idea to publish.',ft_c:'Contact & links',ft_wa:'WhatsApp',ft_yt:'YouTube channel @AhmedRabeaX',ft_pf:'Portfolio',ft_rl:'Showreel',ft_qr:'Scan the code to start a WhatsApp chat.',ft_r:'All rights reserved.'};
+ft_b:'Video editor, content creator and communications engineer. From idea to publish.',ft_c:'Contact & links',ft_wa:'WhatsApp',ft_yt:'YouTube channel @AhmedRabeaX',ft_pf:'Portfolio',ft_rl:'Showreel',ft_qr:'Scan the code to start a WhatsApp chat.',ft_r:'All rights reserved.',
+n0:'About',n6:'Experience',n7:'Films',
+ab_e:'About',ab_t:"Two tracks in one: an engineer's eye and a storyteller's sense of pace",
+ab_p1:"I'm Ahmed Rabea Hassan, a video editor, AI video producer and YouTube creator. I take a video from idea to final cut: script, generated scenes, voice-over, dubbing and subtitles, editing and the cover.",
+ab_p2:"I started editing in January 2023. Three years on I have an Arabic science and history channel, an English channel for AI films, and a published feature-length animated film I wrote. I write the script, generate the scenes, direct the voice, dub and subtitle in 14 languages, and cut the final edit myself.",
+ab_p3:"What makes the difference is the system behind the work: a locked style and colour palette so characters stay consistent across 180 shots, one question as the hook, a cover built to pull clicks, and delivery in every language the audience speaks. I built that system for myself and I use it with clients.",
+ab_p4:"Alongside that I'm studying telecommunications engineering at Delta Higher Institute for Engineering and Technology, expected to graduate in 2027, with CCNA, cybersecurity fundamentals and network design labs in Cisco Packet Tracer.",
+ab_c1:'A reply within 24 hours',ab_c2:'A fixed delivery date agreed up front',ab_c3:'Two free revisions',ab_c4:'Arabic and English',
+ab_f1:'Full name',ab_f2:'Field',ab_f3:'Expected graduation',ab_f4:'Certifications',ab_f5:'Languages',ab_f6:'Working since',ab_f7:'Available for',
+ab_v1:'Ahmed Rabea Hassan',ab_v2:'Telecommunications engineering — Delta Higher Institute for Engineering and Technology',ab_v3:'2027',ab_v4:'CCNAv7 · Cybersecurity fundamentals',ab_v5:'Arabic (native) · English (good)',ab_v6:'January 2023',ab_v7:'Freelance and remote work',
+ex_e:'Experience',ex_t:'Working steadily since January 2023',ex_s:'From a channel built from zero, to a full animated film, to an English channel, to freelance work with clients.',
+e1_y:'2023 — present',e1_t:'Creator and video editor · Ahmed Rabea X (YouTube, Arabic)',e1_o:'An Arabic science and history channel built from scratch.',e1_b1:'I write the script, edit, design the cover, subtitle and publish every video myself.',e1_b2:'I built a repeatable format: a single question as the hook, a list filled onto the cover, and a short-form rhythm.',e1_b3:'My own universe: X55, 8 episodes, 5 characters and a recurring hero.',
+e2_y:'2026',e2_t:'Writer, director and editor · "Pharaohs & Fire" (animated film)',e2_o:'A 12-minute narrative film, published 4 December 2026.',e2_b1:'I wrote the story and a 180-shot list timed shot by shot, then generated and animated every frame.',e2_b2:'I directed the voice and timed the three voice versions line by line on the timeline.',e2_b3:'I cut the final 4K edit and delivered it with titles and subtitles in 14 languages.',
+e3_y:'now',e3_t:'Producer and editor · TimeForge Studio (YouTube, English)',e3_o:'An English channel of AI short films and cinematic documentaries, 40+ videos published.',e3_b1:'Short POV films and long documentaries, including a 41-minute one.',e3_b2:'A locked style and consistent characters across shots and episodes.',e3_b3:'4K films about ancient Egypt, space and future technology.',
+e4_y:'now',e4_t:'Freelance editor, designer and motion · remote',e4_o:'Direct work with clients in Arabic and English.',e4_b1:'YouTube videos, reels and ads, with colour, sound and subtitles.',e4_b2:'Animated films and AI scenes with consistent characters, plus scripts and voice-over.',e4_b3:'Logos, posters and covers, and decks and websites in a single file.',
+st_e:'Study and certificates',st_t:'Telecommunications engineering, and the certificates beside it',st_s:'An academic track in networks and security, with certified courses and hands-on labs on top.',
+st_deg_t:'B.Sc. Telecommunications Engineering',st_deg_m:'Delta Higher Institute for Engineering and Technology · 2021 — 2027 · expected graduation 2027',
+st_deg_d:'Networks and cybersecurity track: TCP/IP, routing and switching, VLANs, subnetting, network troubleshooting, security fundamentals and risk awareness, with hands-on labs in Cisco Packet Tracer.',
+st_ch1:'Packet Tracer',st_ch2:'TCP/IP',st_ch3:'Network design',st_ch4:'VLAN',st_ch5:'Subnetting',
+st_c1_t:'CCNAv7: Switching, Routing, and Wireless Essentials',st_c1_m:'Cisco Networking Academy · May 2025',st_c1_d:'Routing, switching, IP addressing and network troubleshooting — course completion.',
+st_c2_t:'Cyber Security — American Council',st_c2_m:'July 2024 – October 2024',st_c2_d:'Network security fundamentals, risk awareness and best practice.',
+st_c3_t:'University courses and labs',st_c3_m:'Networks, computer architecture and mathematics',st_c3_d:'Hands-on labs in security and network design in Cisco Packet Tracer.',
+st_lang_t:'Languages: ',st_lang_d:'Arabic — native · English — good working proficiency',
+nw_tag:'Newest film on the channel',nw_d:'A silent film with no voice-over: the story of a child born on Mars in the future, published on the Arabic channel. Press the image and it plays right here.',nw_aria:'Play the film Year 2100',
+ad2_tag:'Silent ad · 30 seconds',ad2_t:'The first silent ad',ad2_d:'A motion-design ad with no voice-over at all: five chapters — script, AI scenes, voice, edit, and the numbers. Made in December 2026.',ad2_aria:'Play the silent ad',
+fm_e:'Films and videos',fm_t:'Complete work you can watch right now',fm_s:'From a 12-minute animated film, to long videos and shorts on the Arabic channel, to films and documentaries on the English channel. Every video here is real published work — open any card on YouTube.',
+ff_tag:'Published film',ff_t:'“Pharaohs & Fire” — the biggest tomb robbery in ancient Egypt',ff_d:"A 12-minute animated narrative film I wrote, directed and edited: 1110 BC, the robbers of King Sobekemsaf II's tomb, and the priests who saved the royal mummies. 180 shots on one locked style, three voice versions, and titles and subtitles in 14 languages. 4K export, published 4 December 2026.",
+ff_s1:'film length',ff_s2:'shots',ff_s3:'characters',ff_s4:'voice versions',ff_s5:'languages',ff_s6:'export',ff_cta:'Watch the film',ff_chan:'The channel',
+f_long_t:'Arabic YouTube — long videos',f_long_d:'Science and history, written and edited end to end.',
+f_short_t:'Shorts — the strongest ideas',f_short_d:'Vertical 9:16, built on a single hook.',
+f_en_t:'TimeForge Studio — the English channel',f_en_d:'40+ published videos: AI short films and cinematic documentaries in English, from one-minute films to a 41-minute documentary.',
+vw:'views',
+ds_e:'Design',ds_t:'Visual identity and covers that pull',ds_s:'The channel banner, video covers, logos, posters and social posts, in one style across every platform.',
+ds_b_t:'Channel banner:',ds_b_d:'logo, colours and the channel promise in one strip.',ds_th1:'Pharaohs & Fire film cover',ds_th2:'Dark Nostalgia cover',ds_th3:'Most Expensive Thing cover',ds_th4:'Taiwan 2027 cover',ds_th5:'2000s childhood short cover',ds_th6:'Chernobyl cover',ds_note:'Design happens in Canva and web tools, delivered in each platform’s sizes.',
+q7:'Can I watch complete films of yours?',a7:'Yes. The 12-minute film “Pharaohs & Fire” is published on my channel, and the English channel has 40+ videos, from one-minute films to a 41-minute documentary. All on YouTube, linked in the films section above.',
+q8:'Do you work in English?',a8:'Yes. I run a full English channel (TimeForge Studio) with English writing, voice-over and editing, and I work with clients in Arabic or English, with dubbing and subtitles in more than one language.',
+ft_yt2:'TimeForge English channel',ft_cv:'CV (PDF)',ft_soc:'Social'};
 var META={ar:['أحمد ربيع | من الفكرة إلى النشر – مونتاج وإنتاج محتوى','أحمد ربيع: مونتير فيديو وصانع محتوى ومهندس اتصالات. مونتاج بدقة 4K، أفلام متحركة ومشاهد بالذكاء الاصطناعي، سيناريو، تعليق صوتي ودبلجة، تصميم وصور، مواقع وسير ذاتية، أبحاث وخدمات مكتبية.'],en:['Ahmed Rabea | From idea to publish – Video editing & content production','Ahmed Rabea: video editor, content creator and communications engineer. 4K editing, AI animated films, scripts, voice-over and dubbing, design and photography, websites and CVs, research and office services.']};
 
 /* ---------- Projects ---------- */
@@ -889,5 +1216,34 @@ try{var q=makeQR('https://wa.me/'+WA),qs=$('#qr');qs.setAttribute('viewBox','0 0
 setLang(lang);
 })();
 </script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-li" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7.2v.2M12 17v-4a2 2 0 0 1 4 0v4"/></symbol>
+<symbol id="i-tt" viewBox="0 0 24 24"><path d="M15 4c.6 2.2 2 3.4 4 3.6v2.6c-1.6 0-3-.5-4-1.3v5.4a5.2 5.2 0 1 1-4.4-5.1v2.7a2.5 2.5 0 1 0 1.8 2.4V4z"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M14.5 21v-7h2.6l.4-3h-3V9.2c0-.9.3-1.5 1.6-1.5H18V5.1A21 21 0 0 0 15.9 5c-2.2 0-3.7 1.3-3.7 3.9V11H9.5v3H12v7z"/></symbol>
+<symbol id="i-tg" viewBox="0 0 24 24"><path d="M21 5L3.5 11.2c-.9.3-.9 1.2 0 1.5l4.2 1.4 1.6 4.6c.3.8 1.2 1 1.7.3l2.4-2.7 4.1 3c.7.5 1.5.1 1.7-.8L22 6.2c.2-.9-.3-1.5-1-1.2z"/><path d="M8 14l9.5-6.5"/></symbol>
+</svg>
+<script>
+(function(){
+'use strict';
+var mp=document.getElementById('marsPlay');
+if(mp){mp.addEventListener('click',function(){
+var f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/IONzCo7LKG8?rel=0&modestbranding=1';
+f.title='سنه 2100 — فيلم';
+f.allow='accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+f.allowFullscreen=true;f.referrerPolicy='no-referrer';
+var st=mp.querySelector('.stage');st.innerHTML='';st.appendChild(f);f.focus();})}
+var ap=document.getElementById('adSilentPlay');
+if(ap){ap.addEventListener('click',function(){
+var v=document.createElement('video');
+v.src='ad-silent-30s-web.mp4';v.poster='ad-silent-poster.jpg';
+v.controls=true;v.playsInline=true;v.preload='metadata';
+v.setAttribute('aria-label','الإعلان الصامت — أحمد ربيع');
+var st=ap.querySelector('.stage');st.innerHTML='';st.appendChild(v);v.focus();})}
+})();
+</script>
 </body>
 </html>
+
